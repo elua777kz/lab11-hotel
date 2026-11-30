@@ -1,0 +1,23 @@
+{
+  "name": "lab11-hotel",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "init": "node src/init.js",
+    "sql": "node src/run-sql.js",
+    "start": "node src/server.js",
+    "check": "node test/check.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "drizzle-orm": "^0.45.4",
+    "express": "^5.3.0"
+  },
+  "type": "module"
+}
