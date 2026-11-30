@@ -5,6 +5,7 @@ import { rooms, roomTypes, bookings, bookingServices, guests } from './schema.js
 
 const app = express();
 app.use(express.json());
+app.use(express.static('public'));
 
 const pgCode = (e) => e?.code ?? e?.cause?.code;
 
